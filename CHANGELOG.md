@@ -8,6 +8,13 @@ notes; `readme.txt`'s `== Changelog ==` is WordPress.org's shorter copy.
 
 ## [Unreleased]
 
+## [2.0.8] - 2026-12-01
+
+### Changed
+
+- Browser SDK updated from v4.11.6 to v4.12.0
+  ([SDK changelog](https://docs.payfurl.com/client_sdk/changelog)).
+
 ## [2.0.7] - 2026-11-25
 
 ### Changed
@@ -121,7 +128,8 @@ notes; `readme.txt`'s `== Changelog ==` is WordPress.org's shorter copy.
 
 First release on WordPress.org.
 
-[Unreleased]: https://github.com/payfurl/woocommerce/compare/v2.0.7...HEAD
+[Unreleased]: https://github.com/payfurl/woocommerce/compare/v2.0.8...HEAD
+[2.0.8]: https://github.com/payfurl/woocommerce/compare/v2.0.7...v2.0.8
 [2.0.7]: https://github.com/payfurl/woocommerce/compare/v2.0.6...v2.0.7
 [2.0.6]: https://github.com/payfurl/woocommerce/compare/v2.0.5...v2.0.6
 [2.0.5]: https://github.com/payfurl/woocommerce/compare/v2.0.4...v2.0.5
