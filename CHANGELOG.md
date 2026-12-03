@@ -8,6 +8,15 @@ notes; `readme.txt`'s `== Changelog ==` is WordPress.org's shorter copy.
 
 ## [Unreleased]
 
+## [2.2.0] - 2026-12-03
+
+### Changed
+
+- Browser SDK updated from v4.12.0 to v4.13.0
+  ([SDK changelog](https://docs.payfurl.com/client_sdk/changelog)). It fixes Click to Pay at checkout: a checkout
+  Mastercard does not complete keeps the card form, a half-typed phone number or an empty currency no longer turns
+  Click to Pay off, and the card form no longer stays on "Loading..." when Mastercard's script is blocked.
+
 ## [2.0.8] - 2026-12-01
 
 ### Changed
@@ -128,7 +137,8 @@ notes; `readme.txt`'s `== Changelog ==` is WordPress.org's shorter copy.
 
 First release on WordPress.org.
 
-[Unreleased]: https://github.com/payfurl/woocommerce/compare/v2.0.8...HEAD
+[Unreleased]: https://github.com/payfurl/woocommerce/compare/v2.2.0...HEAD
+[2.2.0]: https://github.com/payfurl/woocommerce/compare/v2.0.8...v2.2.0
 [2.0.8]: https://github.com/payfurl/woocommerce/compare/v2.0.7...v2.0.8
 [2.0.7]: https://github.com/payfurl/woocommerce/compare/v2.0.6...v2.0.7
 [2.0.6]: https://github.com/payfurl/woocommerce/compare/v2.0.5...v2.0.6
