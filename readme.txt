@@ -2,7 +2,7 @@
 Contributors: davidatpayfurldotcom
 Tags: woocommerce, payments, payment gateway, paypal, payto
 Requires at least: 6.7
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 8.2
 Stable tag: 2.2.1
 License: GPL-3.0-or-later
@@ -85,6 +85,7 @@ payFURL's [privacy policy](https://payfurl.com/privacy-policy/). Your use of pay
 = 2.2.1 - 2026-12-09 =
 
 * Browser SDK updated from v4.13.0 to v4.13.1.
+* Tested up to WordPress 7.2.
 
 = 2.2.0 - 2026-12-03 =
 

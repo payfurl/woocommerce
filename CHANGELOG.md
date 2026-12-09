@@ -14,6 +14,7 @@ notes; `readme.txt`'s `== Changelog ==` is WordPress.org's shorter copy.
 
 - Browser SDK updated from v4.13.0 to v4.13.1
   ([SDK changelog](https://docs.payfurl.com/client_sdk/changelog)).
+- Tested up to WordPress 7.2.
 
 ## [2.2.0] - 2026-12-03
 
