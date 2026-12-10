@@ -4,7 +4,7 @@ Tags: woocommerce, payments, payment gateway, paypal, payto
 Requires at least: 6.7
 Tested up to: 7.2
 Requires PHP: 8.2
-Stable tag: 2.2.1
+Stable tag: 2.2.2
 License: GPL-3.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -81,6 +81,10 @@ This plugin sends payments to payFURL, a payment orchestration service run by Pa
 payFURL's [privacy policy](https://payfurl.com/privacy-policy/). Your use of payFURL is governed by your payFURL merchant agreement; see [payfurl.com](https://payfurl.com/) and the [documentation](https://docs.payfurl.com/).
 
 == Changelog ==
+
+= 2.2.2 - 2026-12-10 =
+
+* Browser SDK updated from v4.13.1 to v4.13.2.
 
 = 2.2.1 - 2026-12-09 =
 
